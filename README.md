@@ -17,7 +17,7 @@ Follow these steps to set up and run the AR Virtual Keyboard:
 
 1. **Clone the repository:**
 ```bash
-git clone https://github.com/prxcode/ar-keyboard.git
+git clone https://github.com/prekoda/ar-keyboard.git
 cd ar-keyboard
 ```
 
