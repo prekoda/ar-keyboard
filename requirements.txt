@@ -1,0 +1,6 @@
+opencv-python
+mediapipe
+SpeechRecognition
+PyAudio
+pyautogui
+protobuf>=4.25.3
